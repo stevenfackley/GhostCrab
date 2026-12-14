@@ -19,7 +19,13 @@ fun signingCred(key: String): String? =
 
 android {
     namespace = "com.openclaw.ghostcrab"
-    compileSdk = 37
+    // 37.1: Compose UI 1.13 (compose-bom 2026.11.01) and CameraX 1.7 require compiling
+    // against API 37.1. Compile-time only; targetSdk and minSdk are unchanged.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     val gitSha: String = try {
         providers.exec { commandLine("git", "rev-parse", "--short", "HEAD") }
