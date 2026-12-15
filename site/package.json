@@ -12,15 +12,21 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/mdx": "^8.1.2",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.4.7",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13",
     "typescript": "^5.7.2"
   },
   "overrides": {
     "yaml": "^2.8.3",
     "brace-expansion@1": "^1.1.16",
     "brace-expansion@2": "^2.1.2",
-    "brace-expansion@5": "^5.0.7"
+    "brace-expansion@5": "^5.0.7",
+    "svgo@4": {
+      "css-what": ">=8.1.0 <9.0.0"
+    },
+    "css-select@6": {
+      "css-what": ">=8.1.0 <9.0.0"
+    }
   }
 }

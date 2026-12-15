@@ -12,7 +12,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "ws": "^8.22.0"
+    "ws": "^8.23.1"
   },
   "overrides": {
     "brace-expansion@1": "^1.1.16",
